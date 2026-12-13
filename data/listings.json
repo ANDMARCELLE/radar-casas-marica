@@ -1858,5 +1858,35 @@
     "url": "https://www.quintoandar.com.br/imovel/895917899/alugar/casa-2-quartos-vale-da-figueira-marica",
     "image": "https://www.quintoandar.com.br/img/1200x800/original895917899-106.17663903131846DSC02926.jpg",
     "foundAt": "2026-12-12T07:41:06Z"
+  },
+  {
+    "id": "quintoandar-com-br-imovel-895929984-alugar-casa-3-quartos-recanto-de-itaipuacu-marica",
+    "title": "Casa com 3 quartos para alugar em Recanto de Itaipuaçu, Maricá por R$ 2.800,00",
+    "address": "Maricá - RJ",
+    "bedrooms": 3,
+    "baseRent": 2800.0,
+    "condo": 0,
+    "iptu": 0,
+    "price": 2800.0,
+    "hasYard": true,
+    "site": "QuintoAndar",
+    "url": "https://www.quintoandar.com.br/imovel/895929984/alugar/casa-3-quartos-recanto-de-itaipuacu-marica",
+    "image": "https://www.quintoandar.com.br/img/1200x800/original895929984-30.337416061571364DSC03101.jpg",
+    "foundAt": "2026-12-13T13:18:30Z"
+  },
+  {
+    "id": "quintoandar-com-br-imovel-895930658-alugar-casa-2-quartos-guaratiba-marica",
+    "title": "Casa com 2 quartos para alugar em Guaratiba, Maricá por R$ 1.660,00",
+    "address": "Maricá - RJ",
+    "bedrooms": 2,
+    "baseRent": 1660.0,
+    "condo": 0,
+    "iptu": 0,
+    "price": 1660.0,
+    "hasYard": true,
+    "site": "QuintoAndar",
+    "url": "https://www.quintoandar.com.br/imovel/895930658/alugar/casa-2-quartos-guaratiba-marica",
+    "image": "https://www.quintoandar.com.br/img/1200x800/original895930658-710.5526776216533DSC03004.jpg",
+    "foundAt": "2026-12-13T13:19:05Z"
   }
 ]
