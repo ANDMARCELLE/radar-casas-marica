@@ -1918,5 +1918,35 @@
     "url": "https://www.quintoandar.com.br/imovel/895936516/alugar/casa-2-quartos-jardim-atlantico-central-marica",
     "image": "https://www.quintoandar.com.br/img/1200x800/original895936516-436.606981335864652efaf424-49cd-4320-ad55-23d9cfa15c46-LEAD3P-b7468bbd-36b7-4c4a-8538-79b5f6c422d3.jpg",
     "foundAt": "2026-12-17T23:37:30Z"
+  },
+  {
+    "id": "chavesnamao-com-br-imovel-casa-para-alugar-3-quartos-com-garagem-rj-marica-itaipuacu-480m2-rs4200-id-49509320",
+    "title": "Casa com 3 quartos para alugar em Itaipuaçú, Maricá",
+    "address": "Maricá - RJ",
+    "bedrooms": 3,
+    "baseRent": 84.0,
+    "condo": 0,
+    "iptu": 0,
+    "price": 84.0,
+    "hasYard": true,
+    "site": "Chaves na Mão",
+    "url": "https://www.chavesnamao.com.br/imovel/casa-para-alugar-3-quartos-com-garagem-rj-marica-itaipuacu-480m2-RS4200/id-49509320/",
+    "image": "https://www.chavesnamao.com.br/imn/1200x0630/N/60/imoveis/56998/49509320/rj-marica-itaipuacu-nao-encontrado-casa-sobrado-para-alugar-3-quartos-6b1221c8-3.jpg",
+    "foundAt": "2026-12-18T05:11:33Z"
+  },
+  {
+    "id": "chavesnamao-com-br-imovel-casa-para-alugar-2-quartos-com-garagem-rj-marica-sao-jose-do-imbassai-240m2-rs3800-id-49512891",
+    "title": "Casa com 2 quartos para alugar no São José do Imbassaí, Maricá",
+    "address": "Maricá - RJ",
+    "bedrooms": 2,
+    "baseRent": 70.0,
+    "condo": 0,
+    "iptu": 0,
+    "price": 70.0,
+    "hasYard": true,
+    "site": "Chaves na Mão",
+    "url": "https://www.chavesnamao.com.br/imovel/casa-para-alugar-2-quartos-com-garagem-rj-marica-sao-jose-do-imbassai-240m2-RS3800/id-49512891/",
+    "image": "https://www.chavesnamao.com.br/imn/1200x0630/N/60/imoveis/736217/49512891/rj-marica-sao-jose-do-imbassai-nao-encontrado-casa-sobrado-para-alugar-2-quartos-6b122ffe-1.jpg",
+    "foundAt": "2026-12-18T05:11:50Z"
   }
 ]
