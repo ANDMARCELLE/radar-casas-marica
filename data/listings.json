@@ -2083,5 +2083,20 @@
     "url": "https://www.quintoandar.com.br/imovel/895956163/alugar/casa-2-quartos-itaipuacu-marica",
     "image": "https://www.quintoandar.com.br/img/1200x800/original895956163-484.7391732442531DSC05759.jpg",
     "foundAt": "2026-12-30T11:49:48Z"
+  },
+  {
+    "id": "quintoandar-com-br-imovel-895958572-alugar-casa-2-quartos-centro-marica",
+    "title": "Casa com 2 quartos para alugar em Centro, Maricá por R$ 1.800,00",
+    "address": "Maricá - RJ",
+    "bedrooms": 2,
+    "baseRent": 1800.0,
+    "condo": 0,
+    "iptu": 0,
+    "price": 1800.0,
+    "hasYard": true,
+    "site": "QuintoAndar",
+    "url": "https://www.quintoandar.com.br/imovel/895958572/alugar/casa-2-quartos-centro-marica",
+    "image": "https://www.quintoandar.com.br/img/1200x800/original895958572-581.6534494082791DSC05993.jpg",
+    "foundAt": "2026-12-31T22:39:15Z"
   }
 ]
